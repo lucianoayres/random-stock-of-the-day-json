@@ -202,5 +202,9 @@
     {
         "ticker": "PLAS",
         "name": "PLASCAR PART"
+    },
+    {
+        "ticker": "TRIS",
+        "name": "TRISUL"
     }
 ]
