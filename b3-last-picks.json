@@ -206,5 +206,9 @@
     {
         "ticker": "TRIS",
         "name": "TRISUL"
+    },
+    {
+        "ticker": "GUAR",
+        "name": "GUARARAPES"
     }
 ]
