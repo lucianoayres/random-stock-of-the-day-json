@@ -214,5 +214,9 @@
     {
         "ticker": "QUSW",
         "name": "QUALITY SOFT"
+    },
+    {
+        "ticker": "ODER",
+        "name": "ODERICH"
     }
 ]
