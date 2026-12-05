@@ -222,5 +222,9 @@
     {
         "ticker": "MOVI",
         "name": "MOVIDA"
+    },
+    {
+        "ticker": "WHRL",
+        "name": "WHIRLPOOL"
     }
 ]
