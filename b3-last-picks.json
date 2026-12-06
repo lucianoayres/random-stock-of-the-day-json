@@ -226,5 +226,9 @@
     {
         "ticker": "WHRL",
         "name": "WHIRLPOOL"
+    },
+    {
+        "ticker": "UNIP",
+        "name": "UNIPAR"
     }
 ]
