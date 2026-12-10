@@ -242,5 +242,9 @@
     {
         "ticker": "MSPA",
         "name": "MELHOR SP"
+    },
+    {
+        "ticker": "RPMG",
+        "name": "PET MANGUINH"
     }
 ]
