@@ -254,5 +254,9 @@
     {
         "ticker": "CSMG",
         "name": "COPASA"
+    },
+    {
+        "ticker": "AFLT",
+        "name": "AFLUENTE T"
     }
 ]
