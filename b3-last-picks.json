@@ -258,5 +258,9 @@
     {
         "ticker": "AFLT",
         "name": "AFLUENTE T"
+    },
+    {
+        "ticker": "BLAU",
+        "name": "BLAU"
     }
 ]
