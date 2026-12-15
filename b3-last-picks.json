@@ -262,5 +262,9 @@
     {
         "ticker": "BLAU",
         "name": "BLAU"
+    },
+    {
+        "ticker": "LJQQ",
+        "name": "QUERO-QUERO"
     }
 ]
