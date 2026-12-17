@@ -270,5 +270,9 @@
     {
         "ticker": "DIRR",
         "name": "DIRECIONAL"
+    },
+    {
+        "ticker": "MAPT",
+        "name": "CEMEPE"
     }
 ]
