@@ -274,5 +274,9 @@
     {
         "ticker": "MAPT",
         "name": "CEMEPE"
+    },
+    {
+        "ticker": "ORVR",
+        "name": "ORIZON"
     }
 ]
