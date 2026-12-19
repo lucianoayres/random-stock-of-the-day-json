@@ -278,5 +278,9 @@
     {
         "ticker": "ORVR",
         "name": "ORIZON"
+    },
+    {
+        "ticker": "TEND",
+        "name": "TENDA"
     }
 ]
