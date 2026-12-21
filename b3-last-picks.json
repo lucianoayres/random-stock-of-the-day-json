@@ -286,5 +286,9 @@
     {
         "ticker": "MTIG",
         "name": "METAL IGUACU"
+    },
+    {
+        "ticker": "PSSA",
+        "name": "PORTO SEGURO"
     }
 ]
