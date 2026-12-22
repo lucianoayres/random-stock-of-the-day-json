@@ -290,5 +290,9 @@
     {
         "ticker": "PSSA",
         "name": "PORTO SEGURO"
+    },
+    {
+        "ticker": "CTSA",
+        "name": "SANTANENSE"
     }
 ]
