@@ -298,5 +298,9 @@
     {
         "ticker": "TGMA",
         "name": "TEGMA"
+    },
+    {
+        "ticker": "BMIN",
+        "name": "MERC INVEST"
     }
 ]
