@@ -302,5 +302,9 @@
     {
         "ticker": "BMIN",
         "name": "MERC INVEST"
+    },
+    {
+        "ticker": "MTRE",
+        "name": "MITRE REALTY"
     }
 ]
