@@ -306,5 +306,9 @@
     {
         "ticker": "MTRE",
         "name": "MITRE REALTY"
+    },
+    {
+        "ticker": "JSLG",
+        "name": "JSL"
     }
 ]
