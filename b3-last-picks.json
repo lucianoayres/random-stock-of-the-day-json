@@ -314,5 +314,9 @@
     {
         "ticker": "SANB",
         "name": "SANTANDER BR"
+    },
+    {
+        "ticker": "BMOB",
+        "name": "BEMOBI TECH"
     }
 ]
