@@ -322,5 +322,9 @@
     {
         "ticker": "RSUL",
         "name": "RIOSULENSE"
+    },
+    {
+        "ticker": "CPFE",
+        "name": "CPFL ENERGIA"
     }
 ]
