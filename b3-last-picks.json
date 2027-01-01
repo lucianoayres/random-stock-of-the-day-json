@@ -330,5 +330,9 @@
     {
         "ticker": "BRBI",
         "name": "BR PARTNERS"
+    },
+    {
+        "ticker": "AZEV",
+        "name": "AZEVEDO"
     }
 ]
